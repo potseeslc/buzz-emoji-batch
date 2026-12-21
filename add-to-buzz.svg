@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="40" viewBox="0 0 158 40" role="img" aria-label="Add to Buzz">
+  <rect width="158" height="40" rx="10" fill="#20182a"/>
+  <path stroke="#ff8d68" stroke-linecap="round" stroke-width="3" d="M14 18v4m5-9v14m5-19v24m5-17v10m5-7v4"/>
+  <text x="47" y="26" fill="white" font-family="Arial,sans-serif" font-size="17" font-weight="bold">Add to Buzz</text>
+</svg>

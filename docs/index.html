@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Add Emoji Batch to Buzz</title>
+<style>
+* {box-sizing:border-box}
+body {background:#15111d;color:#fff6ee;font:16px/1.55 system-ui;margin:0;padding:24px;display:grid;place-items:center;min-height:100vh}
+main {max-width:31rem;background:#231d2d;border:1px solid #43394e;border-radius:22px;padding:clamp(20px,5vw,40px)}
+img {border-radius:18px} h1 {font-size:1.65rem;line-height:1.15}
+p,details {color:#dad1e0} a {color:#ffb692} summary {cursor:pointer}
+#open {display:block;text-align:center;padding:12px;background:#ffa174;color:#28151b;font-weight:700;border-radius:12px;text-decoration:none}
+details {font-size:.93rem;margin-top:20px} code {overflow-wrap:anywhere}
+</style>
+<main>
+
+<h1>Emoji Batch</h1>
+<p>Preview and name up to 24 custom emoji at a time. You confirm each batch before publishing.</p>
+<a id="open" href="buzz://plugin-install?repository=https%3A%2F%2Fgithub.com%2Fpotseeslc%2Fbuzz-emoji-batch&amp;ref=main">Open in Buzz</a>
+<p>If Buzz didn’t open automatically, use the button above. Review the <a href="https://github.com/potseeslc/buzz-emoji-batch">plugin source</a> before confirming installation.</p>
+<details><summary>Need help installing?</summary>
+<p><a href="https://buzz.xyz/">Get Buzz Desktop</a>, then open your chosen community.</p>
+<p>For manual installation, download the <a href="https://github.com/potseeslc/buzz-emoji-batch/archive/refs/heads/main.zip">repository ZIP</a> and unzip it. In Buzz, choose Settings → Plugins → Manage plugins → Add → Browse and select the extracted repository folder.</p></details>
+</main>
+<script>window.location.href = document.getElementById("open").href;</script>
+</html>
